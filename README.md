@@ -2,7 +2,7 @@
 
 The official multiplayer server infrastructure for **Sticker Shooter**, developed by **FishFeel Studios**.
 
-Copyright (c) 2026 FishFeel Studios / SuperSuperCCYT. All Rights Reserved.
+Copyright (c) 2026/2027 FishFeel Studios / SuperSuperCCYT. All Rights Reserved.
 
 ## Usage Restrictions
 
