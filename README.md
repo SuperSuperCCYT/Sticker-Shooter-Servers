@@ -17,4 +17,4 @@ You do not have permission to:
 
 Unauthorized use is not permitted.
 
-© 2026 FishFeel Studios / SuperSuperCCYT
+© 2026/2027 FishFeel Studios / SuperSuperCCYT
